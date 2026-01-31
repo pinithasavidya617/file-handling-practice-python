@@ -1,0 +1,8 @@
+{
+  "p-001": {
+    "product_id": "p-001",
+    "name": "laptop",
+    "price": 12350,
+    "quantity": 2
+  }
+}

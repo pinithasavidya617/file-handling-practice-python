@@ -1,0 +1,8 @@
+{
+  "c-001": {
+    "customer_id": "c-001",
+    "name": "Amal",
+    "email": "aaaaa",
+    "phone": "071254785"
+  }
+}
